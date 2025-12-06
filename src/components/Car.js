@@ -4,7 +4,7 @@ export default function Car({prev, next, submit, handleSubmit, handlenext, handl
     const[price, setPrice] = useState("");
     const[model, setModel] = useState("");
     return(
-        <div style={{backgroundColor:"#C8ECF7", width:"250px", height:"250px",margin:"20px", borderRadius:"30px",padding:"20px"}}>
+        <div id="step2" style={{backgroundColor:"#C8ECF7", width:"250px", height:"250px",margin:"20px", borderRadius:"30px",padding:"20px"}}>
             <h2 style={{color:"#467082"}}>Car Details</h2>
         <form style={{display:"flex",flexDirection:"column"}}>
             <p style={{display:"block", color:"#598293ff"}}>Price:</p>

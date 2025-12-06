@@ -4,7 +4,7 @@ export default function Payment({prev, next, submit, handleSubmit, handlenext, h
     const[cardNumber, setCardNumber] = useState('');
     const[expiry, setExpiry] = useState("");
     return(
-        <div style={{backgroundColor:"#C8ECF7", width:"250px", height:"250px",margin:"20px", borderRadius:"30px",padding:"20px"}}>
+        <div id="step3" style={{backgroundColor:"#C8ECF7", width:"250px", height:"250px",margin:"20px", borderRadius:"30px",padding:"20px"}}>
             <h2 style={{color:"#467082"}}>Payment Details</h2>
         <form style={{display:"flex",flexDirection:"column"}}>
             <p style={{display:"block", color:"#598293ff"}}>Credit Card Number:</p>

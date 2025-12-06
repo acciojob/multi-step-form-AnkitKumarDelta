@@ -4,7 +4,7 @@ export default function Customer({prev, next, submit, handleSubmit, handlenext, 
     const[fname, setFname] = useState("");
     const[lname, setLname] = useState("");
     return(
-        <div style={{backgroundColor:"#C8ECF7", width:"250px", height:"250px",margin:"20px", borderRadius:"30px",padding:"20px"}}>
+        <div id="step1" style={{backgroundColor:"#C8ECF7", width:"250px", height:"250px",margin:"20px", borderRadius:"30px",padding:"20px"}}>
             <h2 style={{color:"#084C62"}}>Customer Details</h2>
         <form style={{display:"flex",flexDirection:"column"}}>
             <p style={{display:"block", color:"#598293ff"}}>First Name:</p>
