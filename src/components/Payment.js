@@ -14,15 +14,15 @@ export default function Payment({prev, next, submit, handleSubmit, handlenext, h
         </form>
         {
         prev &&
-        <button style={{backgroundColor:"#97f4bbff", color:"#4c8462ff", border:"none", borderRadius:"10px",padding:"10px",borderRadius:"10px",width:"80px", margin:"5px"}} onClick={handleprev}>Previous</button>
+        <button data-testid="prev" style={{backgroundColor:"#97f4bbff", color:"#4c8462ff", border:"none", borderRadius:"10px",padding:"10px",borderRadius:"10px",width:"80px", margin:"5px"}} onClick={handleprev}>Previous</button>
         }
         {
             next &&
-            <button style={{backgroundColor:"#97f4bbff", color:"#4c8462ff", border:"none", borderRadius:"10px",padding:"10px",borderRadius:"10px",width:"80px", margin:"5px"}} onClick={handlenext}>Next</button>
+            <button data-testid="next" style={{backgroundColor:"#97f4bbff", color:"#4c8462ff", border:"none", borderRadius:"10px",padding:"10px",borderRadius:"10px",width:"80px", margin:"5px"}} onClick={handlenext}>Next</button>
         }
         {
             submit &&
-            <button style={{backgroundColor:"#97f4bbff", color:"#4c8462ff", border:"none", borderRadius:"10px",padding:"10px",borderRadius:"10px",width:"80px", margin:"5px"}} onClick={handleSubmit}>Submit</button>
+            <button data-testid="submit" style={{backgroundColor:"#97f4bbff", color:"#4c8462ff", border:"none", borderRadius:"10px",padding:"10px",borderRadius:"10px",width:"80px", margin:"5px"}} onClick={handleSubmit}>Submit</button>
         }
         </div>  
     )
